@@ -1,24 +1,24 @@
 # NEXUS — Personal Intelligence Hub
 
-A responsive personal workspace for organizing projects, tasks, knowledge notes, and AI prompt workflows.
+A responsive, local-first personal workspace deployed on Vercel.
 
-## Live application
-https://nexus-intelligence-hub.vercel.app
+## Current features
+- Overview dashboard with task metrics and completion progress
+- Task creation, priorities, completion, filtering and deletion
+- Project creation, status updates and deletion
+- Knowledge notes with local persistence
+- JSON export/import backup
+- Installable PWA shell and basic offline caching
+- Responsive dark navy/cyan interface
 
-## Features in the first release
-- Overview dashboard with live local workspace metrics
-- Project tracking
-- Task planner with priority, status, and filtering
-- Knowledge base for notes and ideas
-- AI prompt workspace placeholder
-- JSON export and restore
-- Responsive desktop and mobile layout
+## Important limitations
+- Data is stored in the current browser only (localStorage); it does not sync across devices.
+- No authentication or cloud database is configured.
+- AI Studio is a prompt scratchpad only. It does not call an AI model and does not store API keys.
+- The included starter data is demo content and can be removed from Settings.
 
-## Data and privacy
-This release stores workspace data in the current browser using localStorage. Data is not synced between devices. Export a JSON backup before clearing browser data or changing devices.
+## Run locally
+Open `index.html` in a browser, or serve the directory with any static web server.
 
-## AI integration
-Live AI responses are not connected in this release. The AI Studio currently supports drafting prompts and provides a clear place for a future provider integration. Do not paste API keys into shared or public devices.
-
-## Hosting
-Deployed on Vercel as a static web application. The Vercel project is `nexus-intelligence-hub`.
+## Deploy
+The app is static and can be deployed directly to Vercel.
